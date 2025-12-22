@@ -1,7 +1,8 @@
 import { useState, useEffect } from 'react';
 import axios from 'axios';
 
-const API_URL = 'http://localhost:8080/api/todos';
+// const API_URL = 'http://localhost:8080/api/todos';
+const API_URL = 'http://34.144.227.213/api/todos';
 
 const TodoList = () => {
     const [todos, setTodos] = useState([]);
